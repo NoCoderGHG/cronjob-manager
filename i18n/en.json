@@ -4,12 +4,10 @@
   "lang_en": "English",
   "lang_system": "System language",
   "restart_hint": "Please restart.",
-
   "col_enabled": "Enabled",
   "col_schedule": "Schedule",
   "col_command": "Command",
   "col_label": "Label",
-
   "btn_add": "＋ Add",
   "btn_edit": "✎ Edit",
   "btn_remove": "🗑 Remove",
@@ -18,11 +16,9 @@
   "btn_save": "Save",
   "btn_cancel": "Cancel",
   "btn_choose": "Choose",
-
   "dlg_add_title": "Add cron job",
   "dlg_edit_title": "Edit cron job",
   "dlg_pick_command": "Choose script",
-
   "lbl_label": "Label:",
   "lbl_command": "Command:",
   "lbl_preset": "Schedule:",
@@ -35,10 +31,8 @@
   "lbl_time": "Time:",
   "lbl_weekday_select": "Weekday:",
   "lbl_day_of_month": "Day of month:",
-
   "placeholder_label": "e.g. Backup, Daily update ...",
   "placeholder_command": "e.g. /home/user/scripts/backup.sh",
-
   "preset_every_minute": "Every minute",
   "preset_every_n_minutes": "Every N minutes",
   "preset_hourly": "Hourly",
@@ -46,7 +40,6 @@
   "preset_weekly": "Weekly",
   "preset_monthly": "Monthly",
   "preset_custom": "Custom",
-
   "weekday_0": "Sunday",
   "weekday_1": "Monday",
   "weekday_2": "Tuesday",
@@ -54,7 +47,6 @@
   "weekday_4": "Thursday",
   "weekday_5": "Friday",
   "weekday_6": "Saturday",
-
   "desc_every_minute": "Every minute",
   "desc_every_n_minutes": "Every {n} minutes",
   "desc_hourly": "Hourly at minute {minute}",
@@ -62,7 +54,6 @@
   "desc_weekly": "Weekly on {weekday} at {time}",
   "desc_monthly": "Monthly on day {day} at {time}",
   "desc_custom": "Custom: {expr}",
-
   "confirm_remove": "Really remove this cron job?",
   "no_jobs": "No cron jobs configured.",
   "status_jobs_loaded": "{n} cron job(s) loaded.",
@@ -70,9 +61,10 @@
   "status_removed": "Cron job removed.",
   "status_enabled": "Cron job enabled.",
   "status_disabled": "Cron job disabled.",
-
   "err_crontab_read": "Error reading crontab: {err}",
   "err_crontab_write": "Error writing crontab: {err}",
   "err_no_command": "Please enter a command.",
-  "err_no_selection": "Please select a cron job."
+  "err_no_selection": "Please select a cron job.",
+  "tooltip_about": "About Cron Job Manager",
+  "about_comments": "Manage cron jobs graphically.\n\nPart of the GTK3 Toolbox (NoCoderGHG)."
 }
